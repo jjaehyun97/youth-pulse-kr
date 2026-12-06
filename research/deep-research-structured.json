@@ -1,0 +1,638 @@
+{
+  "meta": {
+    "title": "대한민국 청년 구직·주거·고립 복합위기(Polycrisis) 심층 분석 및 통합 해결 솔루션 리포트",
+    "version": "2026.1",
+    "generatedAt": "2026-12-06T22:45:00+09:00",
+    "methodology": "2024~2026 대한민국 정부 공식 통계·실태조사 및 국내외 선도 해결 모델 교차 딥리서치(Gemini Deep Research Synthesis)",
+    "sourceInstitutions": [
+      "통계청(국가데이터처)",
+      "고용노동부",
+      "국토교통부",
+      "보건복지부",
+      "국무조정실",
+      "한국은행",
+      "한국보건사회연구원",
+      "서울연구원",
+      "한국직업능력연구원",
+      "니트생활자·안무서운회사·사단법인 씨즈"
+    ]
+  },
+  "headlineStats": [
+    {
+      "id": "stat-rested-youth",
+      "domain": "employment",
+      "label": "‘쉬었음’ 청년 규모 및 경력자 비중",
+      "value": "약 59.9만 명 (80%+ 경력자)",
+      "detail": "만 19~34세 ‘쉬었음’ 청년 중 80% 이상은 이미 취업 경험이 있는 이탈자이며 약 23%는 이듬해에도 잔류",
+      "source": "통계청·고용노동부·한국직업능력연구원"
+    },
+    {
+      "id": "stat-youth-homeownership",
+      "domain": "housing",
+      "label": "청년 가구 자가점유율",
+      "value": "약 15%",
+      "detail": "만 34세 이하 대다수가 월세·전세 임차 가구로 금리·월세·관리비 인상에 직접 노출",
+      "source": "국토교통부 주거실태조사"
+    },
+    {
+      "id": "stat-jeonse-fraud",
+      "domain": "housing",
+      "label": "전세사기 피해 20·30대 비중",
+      "value": "75~76% (20대 95%+ 소액보증금)",
+      "detail": "20대 피해자 대다수가 2억 원 이하 소액 보증금에 집중되어 사회초년생 생애 첫 자산 치명타",
+      "source": "국토교통부·국회 국토위 자료"
+    },
+    {
+      "id": "stat-isolated-youth",
+      "domain": "isolation",
+      "label": "고립·은둔 및 위기청년 추산",
+      "value": "약 53~54만 명 (위기청년 ~64만)",
+      "detail": "전체 청년층의 약 5%가 고립·은둔 상태, 취업 실패·구직 단념(30~40%대)이 가장 큰 계기",
+      "source": "국무조정실·보건복지부·한국보건사회연구원"
+    },
+    {
+      "id": "stat-ai-escape",
+      "domain": "isolation",
+      "label": "고립 경험 청년 생성형 AI 의존도",
+      "value": "72.3%",
+      "detail": "구직 단념 청년 41.4%·1인가구 23.5%가 정서적 고립 고위험군이며 72.3%가 AI를 정서적 비상구로 활용",
+      "source": "2026 청년세대 고립보고서"
+    },
+    {
+      "id": "stat-policy-shift",
+      "domain": "isolation",
+      "label": "청년월세 상시화·청년미래센터 확대",
+      "value": "월 20만×24개월 / 2026.03 법 시행",
+      "detail": "청년월세지원 상시화(최대 480만 원) 및 위기청년지원법 시행·청년미래센터 전국 확대·자기돌봄비 연 200만 원",
+      "source": "국토교통부·보건복지부"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "ch-1",
+      "number": 1,
+      "title": "요약 및 핵심 발견: 청년 3대 복합위기(Polycrisis)",
+      "domain": "employment",
+      "summary": "구직 단념·주거비 폭등·고립 은둔은 분리된 문제가 아니라 서로를 증폭시키는 단일 복합위기 회로이며, ‘신청주의’와 ‘원가구 기준’이 사각지대를 키운다.",
+      "keyFindings": [
+        "‘쉬었음’ 청년 약 59.9만 명의 80% 이상은 과거 취업 경험이 있는 이탈자",
+        "전세사기 피해자 75~76%가 20·30대, 청년 자가점유율은 약 15%",
+        "고립·은둔 청년 약 53~54만 명(위기청년 64만), 72.3%가 AI를 정서적 비상구로 사용"
+      ],
+      "relatedPainPointIds": ["emp-rested-reentry", "hou-rent-burden", "iso-job-driven-withdrawal"]
+    },
+    {
+      "id": "ch-2",
+      "number": 2,
+      "title": "청년 구직 위기: ‘쉬었음’ 60만과 경력 이탈자의 늪",
+      "domain": "employment",
+      "summary": "수시채용·중고신입 장벽과 30인 미만 소규모 사업체 조기 퇴사가 맞물려 청년 3명 중 1명이 번아웃을 겪고 노동시장 바깥으로 밀려난다.",
+      "keyFindings": [
+        "‘쉬었음’ 청년의 유보임금은 일반 구직자와 큰 차이가 없어 ‘눈높이 탓’은 사실이 아님(한국은행)",
+        "이듬해에도 ‘쉬었음’ 상태에 잔류하는 비율이 약 23% 이상으로 고착화",
+        "청년층 30% 이상 번아웃 경험, 주원인은 진로·취업 불안(약 39%)",
+        "AI 직무 전환으로 신입 입직 자리가 줄며 직무 미스매치 심화"
+      ],
+      "relatedPainPointIds": [
+        "emp-rested-reentry",
+        "emp-experienced-newbie",
+        "emp-dual-labor",
+        "emp-ai-mismatch",
+        "emp-job-burnout",
+        "emp-policy-mismatch"
+      ]
+    },
+    {
+      "id": "ch-3",
+      "number": 3,
+      "title": "청년 주거 불안: 월세·관리비 꼼수와 전세사기 충격",
+      "domain": "housing",
+      "summary": "자가점유율 15%의 청년층이 월세 인상, 불투명한 정액 관리비, 소액보증금 전세사기, 원가구 기준 탈락이라는 4중고를 겪고 있다.",
+      "keyFindings": [
+        "20대 전세사기 피해자의 95% 이상이 2억 원 이하 소액 보증금에 집중",
+        "원룸·대학가 정액 ‘관리비 꼼수’와 허위 매물 광고로 실질 주거비 급등",
+        "주거비 절약을 위해 프라이버시를 포기하고 합가(셰어)를 택하는 1인가구 증가",
+        "청년월세 지원 상시화에도 부모 소득(원가구) 기준 때문에 독립 생계 청년이 탈락"
+      ],
+      "relatedPainPointIds": [
+        "hou-rent-burden",
+        "hou-maintenance-trick",
+        "hou-jeonse-fraud",
+        "hou-fake-listings",
+        "hou-parent-income-trap",
+        "hou-forced-sharing"
+      ]
+    },
+    {
+      "id": "ch-4",
+      "number": 4,
+      "title": "청년 고립·은둔과 AI 정서 의존 및 청년미래센터",
+      "domain": "isolation",
+      "summary": "취업 실패(30~40%대)가 최대 계기가 되어 고립·은둔으로 이어지며, 2026년 3월 위기청년지원법 시행과 청년미래센터 전국 확대에도 초기 이탈과 신청주의 한계가 남아 있다.",
+      "keyFindings": [
+        "정서적 고립 고위험군: 구직 단념 청년 41.4%, 1인 가구 청년 23.5%",
+        "경제적 압박 때문에 번아웃 상태에서도 온전한 ‘쉼’이 불가능한 악순환",
+        "고립 경험 청년의 72.3%가 비난·상처를 피해 생성형 AI와 대화하며 정서 의존",
+        "청년미래센터 자기돌봄비(연 최대 200만 원) 등 신설되었으나 상담 후 중도 이탈·지역 편차 보완 필요"
+      ],
+      "relatedPainPointIds": [
+        "iso-job-driven-withdrawal",
+        "iso-hikikomori-stigma",
+        "iso-single-household-loneliness",
+        "iso-burnout-no-rest",
+        "iso-ai-emotional-escape",
+        "iso-discovery-gap"
+      ]
+    },
+    {
+      "id": "ch-5",
+      "number": 5,
+      "title": "구직 ↔ 주거 ↔ 고립 복합위기 악순환 메커니즘",
+      "domain": "isolation",
+      "summary": "고용 이탈이 주거비 압박을 부르고, 주거 압박이 심리적 쉼을 박탈해 사회적 고립으로 전이되며, 고립이 다시 구직 재진입을 막는 6대 악순환 고리를 분석한다.",
+      "keyFindings": [
+        "소득 공백 → 월세·관리비 압박 및 주거 하향 이동",
+        "전세사기·고주거비 → 생계형 단기 알바 고착 및 구직 역량 저하",
+        "장기 고립·수면 붕괴 → 서류 증빙·대면 의무 중심 정책에서 배제"
+      ],
+      "relatedPainPointIds": [
+        "emp-rested-reentry",
+        "hou-rent-burden",
+        "iso-job-driven-withdrawal",
+        "iso-burnout-no-rest",
+        "iso-discovery-gap"
+      ]
+    },
+    {
+      "id": "ch-6",
+      "number": 6,
+      "title": "국내 민간 혁신 사례 & 해외 원스톱 통합 벤치마크",
+      "domain": "housing",
+      "summary": "니트생활자·안무서운회사·두더지땅굴 등 국내 당사자 모델과 핀란드 오흐야모, 영국 사회적 처방, 비엔나 사회주택, EU 청년보장제의 한국 적용 시사점을 도출한다.",
+      "keyFindings": [
+        "핀란드 오흐야모: 전국 90여 개 원스톱 센터 + 아웃리치 + 주거 우선(Housing First)",
+        "영국 사회적 처방: 링크 워커가 고립 청년을 지역 예술·스포츠·커뮤니티로 1:1 연결",
+        "국내: 니트컴퍼니(일상 루틴), 안무서운회사(은둔고수 멘토), 두더지땅굴(디지털 안전지대)"
+      ],
+      "relatedPainPointIds": [
+        "iso-hikikomori-stigma",
+        "iso-ai-emotional-escape",
+        "hou-forced-sharing",
+        "emp-rested-reentry"
+      ]
+    },
+    {
+      "id": "ch-7",
+      "number": 7,
+      "title": "3-Horizon 통합 해결 솔루션 블루프린트",
+      "domain": "employment",
+      "summary": "즉시 구축 가능한 디지털 저문턱 브릿지(H1)부터 재진입 일경험·한국형 코리빙(H2), 한국형 오흐야모·4개월 보장제(H3)까지 9대 솔루션을 제안한다.",
+      "keyFindings": [
+        "H1: 비대면 진단-정책 자동 매칭, 관리비·전세 리스크 체커, AI→사회적 처방 브릿지",
+        "H2: ‘쉬었음’ 80% 경력 이탈자 전용 마이크로 일경험 트랙 및 안심 코리빙",
+        "H3: 고용·주거·복지 통합 원스톱 허브 및 청년 4개월 재진입 보장제"
+      ],
+      "relatedPainPointIds": [
+        "emp-policy-mismatch",
+        "hou-parent-income-trap",
+        "hou-jeonse-fraud",
+        "iso-discovery-gap"
+      ]
+    },
+    {
+      "id": "ch-8",
+      "number": 8,
+      "title": "실시간 분석기 연동 지표 및 정책 출처 체계",
+      "domain": "employment",
+      "summary": "Youth Pulse KR 실시간 분석기의 18개 Pain Point 택소노미와 8대 실제 지원 창구를 연결해 오늘의 이슈를 즉시 실행 가능한 대안으로 전환한다.",
+      "keyFindings": [
+        "18개 실시간 Pain Point 가중치 및 복합위기(2개+ 영역 동시발현) 스코어링",
+        "실시간 뉴스·커뮤니티 시그널과 딥리서치 정책 사각지대 경보 자동 매핑",
+        "온통청년·청년미래센터·청년월세지원·안심전세앱 등 즉시 연계"
+      ],
+      "relatedPainPointIds": ["emp-policy-mismatch", "hou-parent-income-trap", "iso-discovery-gap"]
+    }
+  ],
+  "polycrisisLoops": [
+    {
+      "id": "loop-emp-to-hou",
+      "from": "employment",
+      "to": "housing",
+      "title": "소득 공백 → 월세·관리비 압박 & 주거 하향",
+      "mechanism": "수시채용 장기화와 30인 미만 사업체 조기 퇴사로 소득이 끊기면서, 매월 고정 지출되는 월세와 불투명한 정액 관리비가 생존을 위협해 반지하·고시원·강제 합가로 밀려난다.",
+      "evidenceStat": "쉬었음 청년 80%+ 기취업 이탈자 · 자가점유율 약 15%",
+      "breakPointSolutionId": "sol-h1-bridge-matcher"
+    },
+    {
+      "id": "loop-hou-to-emp",
+      "from": "housing",
+      "to": "employment",
+      "title": "주거비 지옥·전세사기 → 생계형 알바 고착 & 구직 역량 손실",
+      "mechanism": "소액 보증금 전세사기 피해와 치솟는 주거비를 메우기 위해 단기 아르바이트에 내몰리면서, 직무 교육·인턴 등 양질의 일자리 진입 준비 시간을 상실한다.",
+      "evidenceStat": "전세사기 피해자 75~76%가 2030 (20대 95%+가 2억 이하)",
+      "breakPointSolutionId": "sol-h1-housing-scanner"
+    },
+    {
+      "id": "loop-emp-to-iso",
+      "from": "employment",
+      "to": "isolation",
+      "title": "반복 탈락·‘쉬었음’ → 사회적 낙인감 & 은둔 전이",
+      "mechanism": "서류 탈락과 퇴사 후 공백이 길어질수록 주변의 시선과 자기 비난이 커져 연락을 끊고 고립·은둔 고위험군으로 진입한다.",
+      "evidenceStat": "고립·은둔 계기 1위 취업 실패(30~40%대) · 구직단념 청년 고립 고위험 41.4%",
+      "breakPointSolutionId": "sol-h2-reentry-track"
+    },
+    {
+      "id": "loop-iso-to-emp",
+      "from": "isolation",
+      "to": "employment",
+      "title": "대면 기피·수면 붕괴 → 구직지원 이탈 & 영구 단절",
+      "mechanism": "3개월 이상 고립이 지속되면 대면 면접과 촘촘한 구직활동 의무(국민취업지원제도 등)를 견디지 못해 중도 이탈하며 노동시장 복귀가 더욱 어려워진다.",
+      "evidenceStat": "쉬었음 청년 이듬해 잔류율 ~23% · 고립 청년 AI 정서 의존 72.3%",
+      "breakPointSolutionId": "sol-h1-ai-social-bridge"
+    },
+    {
+      "id": "loop-hou-to-iso",
+      "from": "housing",
+      "to": "isolation",
+      "title": "1인가구 고정비 압박 → 외출 축소·AI 정서 의존 심화",
+      "mechanism": "원룸 월세·관리비 부담으로 모임·외식 비용을 줄이고 좁은 공간에 고립되면서, 1인 가구 청년이 현실 관계 대신 생성형 AI에만 정서를 의지하는 경향이 강해진다.",
+      "evidenceStat": "1인가구 청년 정서적 고립 고위험 23.5% · 번아웃 30%+",
+      "breakPointSolutionId": "sol-h2-korean-coliving"
+    },
+    {
+      "id": "loop-iso-to-hou",
+      "from": "isolation",
+      "to": "housing",
+      "title": "고립·신청주의 장벽 → 주거 지원 미수혜 & 계약 위험 노출",
+      "mechanism": "도움을 청할 인적 지지체계와 행정 대응 여력이 떨어져 청년월세지원 신청이나 전세 권리분석을 놓치고 불리한 계약·주거 빈곤에 방치된다.",
+      "evidenceStat": "위기청년 ~64만 명 · 신청주의·서류 장벽 사각지대",
+      "breakPointSolutionId": "sol-h3-korean-ohjaamo"
+    }
+  ],
+  "policyGaps": [
+    {
+      "id": "gap-parent-income",
+      "domain": "housing",
+      "title": "원가구(부모 소득·재산) 기준의 모순",
+      "realityVsPolicy": "부모와 경제적 지원이 끊긴 독립 1인 가구 청년이라도 서류상 원가구 소득·재산이 기준을 넘으면 청년월세지원 등 핵심 주거·생계 지원에서 탈락한다.",
+      "affectedGroup": "비수급 독거 청년·가족 갈등으로 분리 거주 중인 사회초년생",
+      "triggerPainPointIds": ["hou-parent-income-trap", "hou-rent-burden", "hou-forced-sharing"],
+      "fixSummary": "독립 생계 청년은 부모 자산 조회를 원칙적으로 면제하고 본인 소득·임대차 실태 중심으로 심사 전환"
+    },
+    {
+      "id": "gap-first-job-bias",
+      "domain": "employment",
+      "title": "‘첫 취업’ 편중 지원 vs ‘80% 기취업 이탈자’ 현실 괴리",
+      "realityVsPolicy": "기존 청년 고용정책이 대학 졸업 예정자·미취업자 첫 알선에 집중되어 있으나, 실제 ‘쉬었음’ 청년의 80% 이상은 중소기업 등에서 조기 퇴사한 경력 이탈자다.",
+      "affectedGroup": "30인 미만 사업체 퇴사 후 번아웃을 겪는 20대 후반~30대 초반 청년",
+      "triggerPainPointIds": ["emp-rested-reentry", "emp-dual-labor", "emp-policy-mismatch"],
+      "fixSummary": "번아웃 회복·심리 상담·단기 직무 재설계를 결합한 ‘경력 이탈자 전용 재진입 브릿지 트랙’ 신설"
+    },
+    {
+      "id": "gap-application-barrier",
+      "domain": "isolation",
+      "title": "‘신청주의’와 대면·증빙 의무가 고립 청년을 배제",
+      "realityVsPolicy": "스스로 서류를 떼고 주민센터·고용센터를 방문해 구직 의무를 이행해야 하는 구조는, 대인 기피와 무기력 상태인 고립·은둔 청년에게 넘을 수 없는 벽이다.",
+      "affectedGroup": "은둔·고립 청년 약 53~54만 명 및 구직 단념 고위험군(41.4%)",
+      "triggerPainPointIds": ["iso-discovery-gap", "iso-hikikomori-stigma", "iso-ai-emotional-escape"],
+      "fixSummary": "비대면 익명 자가진단 + 건보·위기 알림 기반 발견주의 전환 + 링크 워커/은둔고수 아웃리치 의무화"
+    },
+    {
+      "id": "gap-siloed-ministry",
+      "domain": "employment",
+      "title": "고용·주거·복지 부처 칸막이 전달체계 분절",
+      "realityVsPolicy": "청년 한 명이 구직(고용부), 월세·전세(국토부), 마음건강·고립(복지부) 문제를 동시에 겪고 있음에도 각각 다른 플랫폼과 서류 심사를 거쳐야 한다.",
+      "affectedGroup": "2개 이상 영역 위기가 겹친 복합위기(Polycrisis) 청년",
+      "triggerPainPointIds": ["emp-policy-mismatch", "iso-discovery-gap", "hou-parent-income-trap"],
+      "fixSummary": "핀란드 오흐야모 모델처럼 청년미래센터·고용센터·주거복지센터를 연계한 단일 원스톱 사례관리 허브 구축"
+    },
+    {
+      "id": "gap-maintenance-fraud",
+      "domain": "housing",
+      "title": "정액 ‘관리비 꼼수’ 및 소액보증금 사전 검증 사각",
+      "realityVsPolicy": "월세 지원 상한(월 20만 원)을 우회하는 고액 정액 관리비 인상과, 대학가 허위·과장 매물 및 2억 원 이하 소액 전세사기에 대한 계약 전 실시간 방어 장치가 부족하다.",
+      "affectedGroup": "대학가·역세권 원룸 및 빌라·오피스텔 임차 사회초년생",
+      "triggerPainPointIds": ["hou-maintenance-trick", "hou-jeonse-fraud", "hou-fake-listings"],
+      "fixSummary": "계약 전 관리비·등기·시세 통합 AI 리스크 스캐너 보급 및 표준 관리비 공개 의무 모니터링 강화"
+    },
+    {
+      "id": "gap-burnout-rest",
+      "domain": "isolation",
+      "title": "생계 압박 속 ‘쉼’의 불가능과 AI 대리 위안 고착",
+      "realityVsPolicy": "청년 3명 중 1명이 번아웃을 겪지만 월세·생활비 때문에 쉬지 못하거나, 인간관계의 평가를 피해 AI 대화(72.3%)에 머물며 공식 상담 연결까지 가지 못한다.",
+      "affectedGroup": "취준 번아웃 청년 및 1인 가구 정서적 고립 청년(23.5%)",
+      "triggerPainPointIds": ["iso-burnout-no-rest", "iso-ai-emotional-escape", "emp-job-burnout"],
+      "fixSummary": "청년 마음건강 바우처·자기돌봄비(연 200만 원)와 AI 대화→현실 소모임(니트컴퍼니 등) 소프트 브릿지 결합"
+    }
+  ],
+  "benchmarks": [
+    {
+      "id": "bm-fi-ohjaamo",
+      "region": "overseas",
+      "countryOrOrg": "핀란드",
+      "name": "오흐야모(Ohjaamo) + 아웃리치 + Housing First",
+      "domains": ["employment", "housing", "isolation"],
+      "mechanism": "만 15~30세 청년이 실업·주거·금융·심리 상담을 한곳에서 해결하는 전국 90여 개 원스톱 센터와, 찾아가는 아웃리치 청년사업가·주거 우선 원칙을 결합",
+      "koreaAdaptation": "청년미래센터·고용센터·주거복지센터를 통합한 한국형 원스톱 허브 및 초기 이탈 방지 아웃리치"
+    },
+    {
+      "id": "bm-uk-social-prescribing",
+      "region": "overseas",
+      "countryOrOrg": "영국",
+      "name": "사회적 처방(Social Prescribing) & 링크 워커",
+      "domains": ["isolation"],
+      "mechanism": "외로움을 사회적 질병으로 규정하고, 약물 대신 지역 예술·원예·스포츠·자원봉사를 처방하며 ‘링크 워커’가 1:1 연결을 전담",
+      "koreaAdaptation": "청년 마음건강 바우처와 지역 청년센터·소모임을 잇는 한국형 링크 워커 및 사회적 처방 도입"
+    },
+    {
+      "id": "bm-jp-hikikomori",
+      "region": "overseas",
+      "countryOrOrg": "일본",
+      "name": "히키코모리 지역지원센터 & 서포트 스테이션",
+      "domains": ["isolation", "employment"],
+      "mechanism": "방문 아웃리치로 정서 안정을 도운 뒤, 중간 다리인 서포트 스테이션에서 대인관계 훈련·가벼운 일 경험을 거쳐 취업으로 단계적 복귀",
+      "koreaAdaptation": "고립 청년을 곧바로 일반 구직 프로그램에 넣지 않고 ‘관계 회복 → 마이크로 일경험’ 단계 완충지대 설계"
+    },
+    {
+      "id": "bm-at-vienna",
+      "region": "overseas",
+      "countryOrOrg": "오스트리아 비엔나",
+      "name": "사회주택(Social Housing) 커뮤니티 통합 모델",
+      "domains": ["housing", "isolation"],
+      "mechanism": "저렴하고 질 높은 공공·사회주택 단지 내에 청년 커뮤니티 라운지·상담실·직업훈련 공간을 함께 설계해 주거 안정과 사회적 연결을 동시 달성",
+      "koreaAdaptation": "청년안심주택·공공임대에 공유 라운지와 커뮤니티 매니저를 결합한 안심 코리빙 확산"
+    },
+    {
+      "id": "bm-eu-youth-guarantee",
+      "region": "overseas",
+      "countryOrOrg": "유럽연합(EU)",
+      "name": "청년보장제(Youth Guarantee)",
+      "domains": ["employment", "isolation"],
+      "mechanism": "청년이 실직하거나 교육에서 이탈한 지 4개월 이내에 양질의 일자리·교육·훈련·인턴십 기회를 반드시 보장해 장기 니트화 차단",
+      "koreaAdaptation": "퇴사 후 4개월 골든타임 내 자동 알림 및 ‘쉬었음’ 예방 패키지 선제 제안 체계 구축"
+    },
+    {
+      "id": "bm-kr-neetpeople",
+      "region": "domestic",
+      "countryOrOrg": "니트생활자",
+      "name": "니트컴퍼니 (가상 회사 출근 일상 회복)",
+      "domains": ["isolation", "employment"],
+      "mechanism": "무업 청년들이 가상의 회사에 출근하듯 온·오프라인으로 매일 작은 과업을 수행하며 생활 리듬과 느슨한 연대감을 회복",
+      "koreaAdaptation": "구직 단념·쉬었음 청년을 위한 저문턱 비대면 루틴 챌린지 및 프로젝트형 일경험과 직결"
+    },
+    {
+      "id": "bm-kr-unscary",
+      "region": "domestic",
+      "countryOrOrg": "안무서운회사",
+      "name": "은둔고수 당사자 멘토링 & 셰어·일자리 연계",
+      "domains": ["isolation", "housing", "employment"],
+      "mechanism": "은둔 경험이 있는 당사자(‘은둔고수’)가 직접 멘토로 참여해 비난 없는 정서 안전지대와 주거·일자리 복귀를 지원",
+      "koreaAdaptation": "청년미래센터 등 공공 상담의 초기 이탈률을 줄이기 위한 당사자 동료 지원가(Peer Supporter) 배치"
+    },
+    {
+      "id": "bm-kr-doodeoji",
+      "region": "domestic",
+      "countryOrOrg": "사단법인 씨즈",
+      "name": "두더지땅굴 (고립·은둔 청년 디지털 안전지대)",
+      "domains": ["isolation"],
+      "mechanism": "방 안 청년들의 주 소통 채널인 온라인에서 익명성과 안전감을 보장해 서로의 일상을 나누며 외부 연결의 발판 마련",
+      "koreaAdaptation": "AI 정서 의존(72.3%) 청년을 익명 온라인 커뮤니티로 부드럽게 연결하는 1단계 디지털 넛지"
+    },
+    {
+      "id": "bm-kr-ansimjeonse",
+      "region": "domestic",
+      "countryOrOrg": "국토교통부·HUG",
+      "name": "안심전세앱 & 전세피해예방지원센터",
+      "domains": ["housing"],
+      "mechanism": "빌라·오피스텔 적정 시세, 악성 임대인·보증사고 이력, 등기부 권리관계를 계약 전 자가 점검하고 무료 법률·권리 상담 제공",
+      "koreaAdaptation": "실시간 매물·관리비 위험 신호 분석과 원클릭 사전 권리분석 체크리스트 결합"
+    },
+    {
+      "id": "bm-kr-mindvoucher",
+      "region": "domestic",
+      "countryOrOrg": "보건복지부·지자체",
+      "name": "청년 마음건강 바우처 & 청년미래센터",
+      "domains": ["isolation"],
+      "mechanism": "정서적 어려움을 겪는 청년에게 전문 심리상담 바우처와 자기돌봄비(연 최대 200만 원)를 연계해 조기 치유와 일상 회복 지원",
+      "koreaAdaptation": "취준 번아웃(30%+) 시그널 감지 즉시 비대면 신청 경로 및 자기돌봄 지원 안내"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "sol-h1-bridge-matcher",
+      "horizon": "H1",
+      "horizonLabel": "Horizon 1 · 즉시 디지털 개입 (0~6개월)",
+      "title": "‘브릿지 AI’ 비대면 복합위기 진단 & 정책 자동 매칭기",
+      "domains": ["employment", "housing", "isolation"],
+      "targetPainPointIds": ["emp-policy-mismatch", "hou-parent-income-trap", "iso-discovery-gap", "emp-rested-reentry"],
+      "targetPolicyGapIds": ["gap-application-barrier", "gap-siloed-ministry", "gap-parent-income"],
+      "description": "청년이 자신의 실생활 고민을 자연어로 입력하면 구직·주거·고립 복합 Pain Point를 자동 분류하고, 원가구 소득 예외 요건과 신청 가능한 정부·민간 창구(청년월세지원·청년미래센터·국민취업지원제도·마음건강 바우처)를 한 번에 매칭해 신청 장벽을 낮춘다.",
+      "mvpFeatureSpec": "실시간 고민 텍스트 진단기(/api/analyze) + 18개 Pain Point 온톨로지 매핑 + 사각지대 경고 및 8대 지원 창구 딥링크",
+      "expectedImpact": "신청주의 정보 격차 해소 및 복합위기 청년의 초기 제도 이탈률 감소",
+      "benchmarkRefs": ["핀란드 오흐야모", "보건복지부 온라인 자가진단"],
+      "actionablePolicies": ["청년월세 지원(상시화)", "청년미래센터", "온통청년"]
+    },
+    {
+      "id": "sol-h1-housing-scanner",
+      "horizon": "H1",
+      "horizonLabel": "Horizon 1 · 즉시 디지털 개입 (0~6개월)",
+      "title": "계약 전 전세사기·‘관리비 꼼수’ 리스크 스캐너",
+      "domains": ["housing"],
+      "targetPainPointIds": ["hou-jeonse-fraud", "hou-maintenance-trick", "hou-fake-listings", "hou-rent-burden"],
+      "targetPolicyGapIds": ["gap-maintenance-fraud"],
+      "description": "사회초년생이 원룸·빌라·오피스텔 계약 전 보증금, 월세, 정액 관리비, 등기 위험 신호를 점검해 소액보증금 전세사기와 허위 매물, 관리비 꼼수를 사전에 차단하고 전세피해예방지원센터 무료 상담으로 연결한다.",
+      "mvpFeatureSpec": "계약 조건 입력 시 전세가율·관리비 과다 경고·등기/임대인 필수 체크리스트 자동 생성 + 안심전세앱 연동 안내",
+      "expectedImpact": "20대 소액보증금(2억 이하 95%+) 전세사기 피해 사전 예방 및 과도한 정액 관리비 방어",
+      "benchmarkRefs": ["국토교통부 안심전세앱", "서울시 전세사기 위험도 분석 연계"],
+      "actionablePolicies": ["안심전세앱·전세피해지원센터", "청년월세 지원(상시화)"]
+    },
+    {
+      "id": "sol-h1-ai-social-bridge",
+      "horizon": "H1",
+      "horizonLabel": "Horizon 1 · 즉시 디지털 개입 (0~6개월)",
+      "title": "AI 정서 의존(72.3%) → 현실 ‘사회적 처방’ 소프트 브릿지",
+      "domains": ["isolation"],
+      "targetPainPointIds": ["iso-ai-emotional-escape", "iso-single-household-loneliness", "iso-hikikomori-stigma", "iso-burnout-no-rest"],
+      "targetPolicyGapIds": ["gap-burnout-rest", "gap-application-barrier"],
+      "description": "인간관계 상처를 피해 생성형 AI에만 고민을 털어놓는 고립 청년에게 24시간 비난 없는 정서 지지를 제공하되, 대화 맥락에 맞춰 익명 커뮤니티(두더지땅굴)·비대면 루틴(니트컴퍼니)·청년 마음건강 바우처로 부담 없이 한 걸음씩 연결한다.",
+      "mvpFeatureSpec": "고립·번아웃 수준별 3단계 마이크로 챌린지(비대면 루틴 → 익명 모임 → 링크 워커 연결) 추천 엔진",
+      "expectedImpact": "디지털 고립에 머물던 청년이 낙인감 없이 현실 관계망과 전문 상담으로 이동",
+      "benchmarkRefs": ["사단법인 씨즈 두더지땅굴", "영국 사회적 처방", "니트생활자"],
+      "actionablePolicies": ["청년 마음건강 바우처", "청년미래센터"]
+    },
+    {
+      "id": "sol-h2-reentry-track",
+      "horizon": "H2",
+      "horizonLabel": "Horizon 2 · 중기 커뮤니티·시장 모델 (6~18개월)",
+      "title": "‘쉬었음’ 경력 이탈자(80%) 전용 마이크로 일경험 브릿지",
+      "domains": ["employment", "isolation"],
+      "targetPainPointIds": ["emp-rested-reentry", "emp-experienced-newbie", "emp-job-burnout", "emp-ai-mismatch", "iso-job-driven-withdrawal"],
+      "targetPolicyGapIds": ["gap-first-job-bias"],
+      "description": "30인 미만 소규모 직장 퇴사 등으로 번아웃을 겪은 경력 이탈 청년에게 ‘즉시 정규직’ 대신 주 15~20시간 직무 회복 프로젝트, AI 실무 업스킬링, 심리 상담을 패키지로 제공해 이듬해 ‘쉬었음’ 잔류(23%+)를 차단한다.",
+      "mvpFeatureSpec": "경력 단절 유형별(번아웃형·이직소극형·AI미스매치형) 6주 마이크로 일경험 & 포트폴리오 매칭 플랫폼",
+      "expectedImpact": "취업 경험이 있는 ‘쉬었음’ 청년 80%의 노동시장 재진입률 제고 및 상흔 효과 완화",
+      "benchmarkRefs": ["일본 서포트 스테이션", "니트생활자 니트컴퍼니"],
+      "actionablePolicies": ["청년성장프로젝트", "국민취업지원제도"]
+    },
+    {
+      "id": "sol-h2-korean-coliving",
+      "horizon": "H2",
+      "horizonLabel": "Horizon 2 · 중기 커뮤니티·시장 모델 (6~18개월)",
+      "title": "주거 안정 × 느슨한 연대 한국형 청년 안심 코리빙",
+      "domains": ["housing", "isolation"],
+      "targetPainPointIds": ["hou-forced-sharing", "hou-rent-burden", "iso-single-household-loneliness", "iso-burnout-no-rest"],
+      "targetPolicyGapIds": ["gap-burnout-rest", "gap-parent-income"],
+      "description": "월세·관리비 부담으로 프라이버시를 포기하거나 고립되는 1인 가구 청년을 위해, 투명한 실비 관리비·보증 안전장치를 갖춘 주거 공간과 느슨한 커뮤니티·링크 워커 프로그램을 결합한다.",
+      "mvpFeatureSpec": "지역별 안심 코리빙·청년안심주택 매칭 및 입주자 생활 루틴·마음건강 커뮤니티 모듈",
+      "expectedImpact": "1인 가구 정서적 고립 고위험군(23.5%) 완화 및 비자발적 열악 합가 축소",
+      "benchmarkRefs": ["오스트리아 비엔나 사회주택", "영국 링크 워커"],
+      "actionablePolicies": ["청년월세 지원(상시화)", "청년미래센터"]
+    },
+    {
+      "id": "sol-h2-outreach-parent-fix",
+      "horizon": "H2",
+      "horizonLabel": "Horizon 2 · 중기 커뮤니티·시장 모델 (6~18개월)",
+      "title": "원가구 기준 합리화 & 당사자 ‘은둔고수’ 아웃리치 네트워크",
+      "domains": ["housing", "isolation"],
+      "targetPainPointIds": ["hou-parent-income-trap", "iso-discovery-gap", "iso-hikikomori-stigma"],
+      "targetPolicyGapIds": ["gap-parent-income", "gap-application-barrier"],
+      "description": "독립 생계 청년의 부모 소득·재산 기준 배제 트랙을 표준화하고, 청년미래센터 초기 상담 이후 중도 이탈하는 청년을 은둔 경험 당사자(‘은둔고수’)와 지역 활동가가 지속 팔로업한다.",
+      "mvpFeatureSpec": "독립 생계 소명 서류 간소화 가이드 + 초기 상담 이탈 위험 알람 및 동료 멘토 매칭",
+      "expectedImpact": "원가구 탈락 사각지대 축소 및 청년미래센터 초기 상담 이탈률 급감",
+      "benchmarkRefs": ["안무서운회사 은둔고수", "핀란드 아웃리치 청년사업가"],
+      "actionablePolicies": ["청년미래센터", "청년월세 지원(상시화)"]
+    },
+    {
+      "id": "sol-h3-korean-ohjaamo",
+      "horizon": "H3",
+      "horizonLabel": "Horizon 3 · 장기 구조·제도 개혁 (18개월+)",
+      "title": "한국형 ‘오흐야모(Ohjaamo)’ 3부처 원스톱 청년 통합 허브",
+      "domains": ["employment", "housing", "isolation"],
+      "targetPainPointIds": ["emp-policy-mismatch", "hou-parent-income-trap", "iso-discovery-gap"],
+      "targetPolicyGapIds": ["gap-siloed-ministry", "gap-application-barrier"],
+      "description": "고용부(고용센터)·국토부(주거복지)·복지부(청년미래센터) 데이터를 단일 사례관리 시스템으로 통합해, 청년이 한 번만 진단받으면 구직·주거·마음건강 서비스를 한 창구에서 동시 지원받는다.",
+      "mvpFeatureSpec": "지자체 청년센터·청년미래센터용 통합 복합위기 대시보드(실시간 지역 Pain Point 모니터링 포함)",
+      "expectedImpact": "부처 칸막이로 인한 복합위기 청년 방치 해소 및 행정 중복 비용 절감",
+      "benchmarkRefs": ["핀란드 오흐야모(Ohjaamo)"],
+      "actionablePolicies": ["온통청년", "청년미래센터", "국민취업지원제도"]
+    },
+    {
+      "id": "sol-h3-youth-guarantee",
+      "horizon": "H3",
+      "horizonLabel": "Horizon 3 · 장기 구조·제도 개혁 (18개월+)",
+      "title": "한국형 ‘청년 4개월 재진입 보장제’ (골든타임 선제 개입)",
+      "domains": ["employment", "isolation"],
+      "targetPainPointIds": ["emp-rested-reentry", "emp-job-burnout", "iso-job-driven-withdrawal"],
+      "targetPolicyGapIds": ["gap-first-job-bias", "gap-application-barrier"],
+      "description": "고용보험 상실·졸업 후 4개월 이내에 맞춤형 일경험, 직무훈련, 주거비·자기돌봄비 패키지를 자동 제안해 ‘쉬었음(23% 잔류)’과 장기 고립(41.4% 고위험)으로 굳어지기 전 골든타임을 지킨다.",
+      "mvpFeatureSpec": "고용 단절 30·60·90·120일 경과별 단계적 넛지 및 4개월 보장 프로그램 자동 알림 프로토콜",
+      "expectedImpact": "장기 미취업 상흔 효과 및 구직 단념발 고립·은둔 신규 유입 원천 차단",
+      "benchmarkRefs": ["EU 청년보장제(Youth Guarantee)"],
+      "actionablePolicies": ["국민취업지원제도", "청년성장프로젝트", "청년미래센터"]
+    },
+    {
+      "id": "sol-h3-labor-dual-structure",
+      "horizon": "H3",
+      "horizonLabel": "Horizon 3 · 장기 구조·제도 개혁 (18개월+)",
+      "title": "노동시장 이중구조 완화 & 중소기업 근로환경 상생 인증",
+      "domains": ["employment"],
+      "targetPainPointIds": ["emp-dual-labor", "emp-experienced-newbie", "emp-rested-reentry"],
+      "targetPolicyGapIds": ["gap-first-job-bias"],
+      "description": "첫 직장에서 청년이 조기 퇴사하는 주원인인 30인 미만 중소기업의 근로 여건·조직문화·임금 격차를 줄이기 위해, 채용 장려금을 근로환경 개선·직무 성장 체계와 연계한다.",
+      "mvpFeatureSpec": "청년 친화 중소기업 근로환경 투명 지표 및 청년일자리도약장려금·근속 인센티브 연동 가이드",
+      "expectedImpact": "중소기업 첫 직장 조기 이탈률 감소로 ‘쉬었음’ 80% 경력 이탈 유입 근본 완화",
+      "benchmarkRefs": ["고용노동부 노동시장 이중구조 개선 권고"],
+      "actionablePolicies": ["청년일자리도약장려금", "청년성장프로젝트"]
+    }
+  ],
+  "supportPrograms": [
+    {
+      "id": "prog-youth-future-center",
+      "name": "청년미래센터 (고립·은둔·가족돌봄청년 전담)",
+      "agency": "보건복지부 · 전국 지자체",
+      "domain": "isolation",
+      "benefit": "발굴→척도 진단→일상회복→사회참여 맞춤형 사례관리 및 자기돌봄비(연 최대 200만 원 선) 연계",
+      "eligibilityNote": "고립·은둔 청년(만 19~39세 등 지역 기준) 및 가족돌봄청년, 주변인 대리 신청 가능(2026.03 법 시행)",
+      "blindSpotWarning": "대면 방문을 꺼리는 경우 온라인 24시간 익명 자가진단으로 먼저 시작하고, 초기 상담 후 이탈하지 않도록 비대면 팔로업을 요청하세요.",
+      "url": "https://www.bokjiro.go.kr",
+      "targetPainPointIds": ["iso-job-driven-withdrawal", "iso-hikikomori-stigma", "iso-single-household-loneliness", "iso-discovery-gap"]
+    },
+    {
+      "id": "prog-youth-rent-support",
+      "name": "청년월세 지원사업 (상시화)",
+      "agency": "국토교통부 · 복지로",
+      "domain": "housing",
+      "benefit": "월 최대 20만 원씩 최장 24개월(총 최대 480만 원) 월세 지원 (청약통장 가입 요건 폐지)",
+      "eligibilityNote": "부모와 별도 거주하는 만 19~34세 무주택 청년, 연중 상시 복지로·주민센터 신청 가능",
+      "blindSpotWarning": "본인 소득뿐 아니라 원가구(부모) 소득·재산 기준이 적용되어 탈락할 수 있으므로, 30세 이상·혼인·실질 생계 분리 예외 요건을 반드시 먼저 확인하세요.",
+      "url": "https://www.bokjiro.go.kr",
+      "targetPainPointIds": ["hou-rent-burden", "hou-parent-income-trap", "hou-forced-sharing"]
+    },
+    {
+      "id": "prog-ansim-jeonse",
+      "name": "안심전세앱 & 전세피해지원센터",
+      "agency": "국토교통부 · HUG 주택도시보증공사",
+      "domain": "housing",
+      "benefit": "시세·악성임대인·보증사고 이력 사전 조회 및 등기부·계약서 무료 권리분석, 피해 시 LH 매입·긴급주거·선지급 연계",
+      "eligibilityNote": "전·월세 계약 예정 청년 및 전세사기 피해 임차인 누구나 무료 이용",
+      "blindSpotWarning": "2억 원 이하 소액보증금 빌라·오피스텔 계약 전 반드시 선순위 근저당·신탁등기·체납 여부를 사전 확인하고, 정액 관리비 내역은 계약서 특약으로 명시하세요.",
+      "url": "https://www.khug.or.kr",
+      "targetPainPointIds": ["hou-jeonse-fraud", "hou-fake-listings", "hou-maintenance-trick"]
+    },
+    {
+      "id": "prog-national-employment",
+      "name": "국민취업지원제도",
+      "agency": "고용노동부 · 고용24",
+      "domain": "employment",
+      "benefit": "1:1 취업지원서비스 및 구직촉진수당·취업성공수당, 일경험 프로그램 연계",
+      "eligibilityNote": "저소득 구직자 및 미취업 청년(1유형·2유형 소득·재산 기준 상이)",
+      "blindSpotWarning": "구직활동 의무 이행 주기가 촘촘해 번아웃·고립 상태에서는 중도 포기하기 쉽습니다. 심리 안정이 우선이면 청년성장프로젝트나 마음건강 바우처와 병행하세요.",
+      "url": "https://www.work24.go.kr",
+      "targetPainPointIds": ["emp-rested-reentry", "emp-experienced-newbie", "emp-policy-mismatch", "emp-ai-mismatch"]
+    },
+    {
+      "id": "prog-youth-growth",
+      "name": "청년성장프로젝트",
+      "agency": "고용노동부 · 지자체 청년카페",
+      "domain": "employment",
+      "benefit": "‘쉬었음’ 전환 예방을 위한 초기 맞춤형 상담, 일상·구직 의욕 고취, 직무 역량 프로그램",
+      "eligibilityNote": "만 15~34세 미취업 청년 및 초기 경력 적응이 필요한 재직·퇴사 청년",
+      "blindSpotWarning": "일반 취업 알선과 달리 번아웃·초기 이탈 예방에 초점을 맞추고 있으므로, 퇴사 직후 공백기가 길어지기 전에 먼저 문을 두드리는 것이 유리합니다.",
+      "url": "https://www.work24.go.kr",
+      "targetPainPointIds": ["emp-rested-reentry", "emp-job-burnout", "emp-policy-mismatch"]
+    },
+    {
+      "id": "prog-job-leap-incentive",
+      "name": "청년일자리도약장려금",
+      "agency": "고용노동부",
+      "domain": "employment",
+      "benefit": "중소기업 취업 청년의 장기근속 지원 및 수도권·비수도권 여건 맞춤형 채용·근속 인센티브",
+      "eligibilityNote": "취업애로청년(4개월+ 실업 등) 및 중소기업 정규직 취업자",
+      "blindSpotWarning": "단순 채용 지원뿐 아니라 비수도권 근속 연계 등 개편 기준과 사업장의 근로환경(이탈률·초과근무)을 함께 확인하고 지원하세요.",
+      "url": "https://www.work24.go.kr",
+      "targetPainPointIds": ["emp-dual-labor", "emp-rested-reentry"]
+    },
+    {
+      "id": "prog-mind-health-voucher",
+      "name": "청년 마음건강 지원사업 (심리상담 바우처)",
+      "agency": "보건복지부 · 지자체",
+      "domain": "isolation",
+      "benefit": "전문 심리상담 1:1 기본 회기 바우처 지원 (우울·불안·취준 번아웃 완화)",
+      "eligibilityNote": "정서적 어려움이 있는 청년(소득 기준 무관 우선지원 및 지자체별 세부 기준 적용)",
+      "blindSpotWarning": "예산 소진 시 대기 기간이 발생할 수 있으며, 대면 상담이 부담스러우면 비대면 상담 옵션 또는 지자체 청년마음건강센터를 먼저 확인하세요.",
+      "url": "https://www.bokjiro.go.kr",
+      "targetPainPointIds": ["iso-burnout-no-rest", "emp-job-burnout", "iso-single-household-loneliness", "iso-ai-emotional-escape"]
+    },
+    {
+      "id": "prog-ontong-youth",
+      "name": "온통청년 (통합 청년정책 포털) & 민간 연대 창구",
+      "agency": "국무조정실 · 한국고용정보원 · 민간(니트생활자·안무서운회사·두더지땅굴)",
+      "domain": "isolation",
+      "benefit": "중앙·지자체 청년정책 맞춤 검색 및 니트컴퍼니·두더지땅굴 등 저문턱 일상 회복 커뮤니티 연결",
+      "eligibilityNote": "대한민국 청년 누구나 무료 조회 및 민간 프로그램 수시 모집 참여",
+      "blindSpotWarning": "공고문이 복잡해 자신에게 맞는 제도를 놓치기 쉬우므로 지역 서울청년센터 등 오프라인 매니저의 신청 보조나 당사자 커뮤니티를 함께 활용하세요.",
+      "url": "https://www.youthcenter.go.kr",
+      "targetPainPointIds": ["emp-policy-mismatch", "iso-discovery-gap", "iso-ai-emotional-escape", "iso-hikikomori-stigma"]
+    }
+  ]
+}
