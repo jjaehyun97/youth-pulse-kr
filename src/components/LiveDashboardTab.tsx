@@ -48,32 +48,36 @@ export function LiveDashboardTab({
           return (
             <div
               key={domain}
-              className={`rounded-xl border ${meta.borderClass} bg-white p-4 shadow-xs`}
+              className={`rounded-xl border ${meta.borderClass} bg-white p-4 shadow-xs dark:bg-slate-900`}
             >
               <div className="flex items-center justify-between">
                 <span className={`rounded-full border px-2.5 py-0.5 text-xs font-bold ${meta.badgeClass}`}>
                   {meta.label}
                 </span>
-                <span className="tabular-nums text-xs font-semibold text-slate-500">
+                <span className="tabular-nums text-xs font-semibold text-slate-500 dark:text-slate-400">
                   평균 긴급도 {stat.avgUrgency}
                 </span>
               </div>
               <div className="mt-3 flex items-baseline gap-2">
-                <span className="tabular-nums text-2xl font-bold text-slate-900">{stat.count}</span>
-                <span className="text-xs text-slate-500">건 (전체의 {stat.sharePercent}%)</span>
+                <span className="tabular-nums text-2xl font-bold text-slate-900 dark:text-slate-100">
+                  {stat.count}
+                </span>
+                <span className="text-xs text-slate-500 dark:text-slate-400">
+                  건 (전체의 {stat.sharePercent}%)
+                </span>
               </div>
               <div className="mt-3 flex flex-wrap gap-1.5">
                 {stat.topKeywords.length > 0 ? (
                   stat.topKeywords.map((kw) => (
                     <span
                       key={kw}
-                      className="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-700"
+                      className="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-700 dark:bg-slate-800 dark:text-slate-300"
                     >
                       #{kw}
                     </span>
                   ))
                 ) : (
-                  <span className="text-xs text-slate-400">키워드 수집 중</span>
+                  <span className="text-xs text-slate-400 dark:text-slate-500">키워드 수집 중</span>
                 )}
               </div>
             </div>
@@ -84,23 +88,47 @@ export function LiveDashboardTab({
       {/* 2. Polycrisis Live Triangle & Pain Point Top 10 */}
       <div className="grid grid-cols-1 gap-6 lg:grid-cols-12">
         {/* Polycrisis Matrix */}
-        <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs lg:col-span-5">
+        <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900 lg:col-span-5">
           <div className="flex items-center gap-2">
-            <GitMerge className="h-4 w-4 text-rose-600" />
-            <h2 className="text-base font-bold text-slate-900">
+            <GitMerge className="h-4 w-4 text-rose-600 dark:text-rose-400" />
+            <h2 className="text-base font-bold text-slate-900 dark:text-slate-100">
               구직 ↔ 주거 ↔ 고립 복합위기(Polycrisis) 연결도
             </h2>
           </div>
-          <p className="mt-1 text-xs text-slate-500">
+          <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
             단일 기사·현장 시그널에서 2개 이상 영역의 Pain Point가 동시에 포착된 전이 건수입니다.
           </p>
 
           {/* Compact Visual Triangle */}
-          <div className="mt-4 rounded-xl border border-slate-100 bg-slate-50 p-4">
+          <div className="mt-4 rounded-xl border border-slate-100 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-950/70">
             <svg viewBox="0 0 320 185" className="mx-auto w-full max-w-xs" aria-label="복합위기 연결 다이어그램">
-              <line x1="160" y1="30" x2="60" y2="150" stroke="#94a3b8" strokeWidth="2.5" strokeDasharray="4 3" />
-              <line x1="160" y1="30" x2="260" y2="150" stroke="#94a3b8" strokeWidth="2.5" strokeDasharray="4 3" />
-              <line x1="60" y1="150" x2="260" y2="150" stroke="#94a3b8" strokeWidth="2.5" strokeDasharray="4 3" />
+              <line
+                x1="160"
+                y1="30"
+                x2="60"
+                y2="150"
+                className="stroke-slate-400 dark:stroke-slate-600"
+                strokeWidth="2.5"
+                strokeDasharray="4 3"
+              />
+              <line
+                x1="160"
+                y1="30"
+                x2="260"
+                y2="150"
+                className="stroke-slate-400 dark:stroke-slate-600"
+                strokeWidth="2.5"
+                strokeDasharray="4 3"
+              />
+              <line
+                x1="60"
+                y1="150"
+                x2="260"
+                y2="150"
+                className="stroke-slate-400 dark:stroke-slate-600"
+                strokeWidth="2.5"
+                strokeDasharray="4 3"
+              />
 
               {/* Nodes */}
               <rect x="115" y="10" width="90" height="32" rx="16" fill="#4f46e5" />
@@ -119,18 +147,60 @@ export function LiveDashboardTab({
               </text>
 
               {/* Edge Badges */}
-              <rect x="74" y="75" width="56" height="22" rx="6" fill="#ffffff" stroke="#cbd5e1" />
-              <text x="102" y="90" textAnchor="middle" fill="#0f172a" fontSize="11" fontWeight="700">
+              <rect
+                x="74"
+                y="75"
+                width="56"
+                height="22"
+                rx="6"
+                className="fill-white stroke-slate-300 dark:fill-slate-900 dark:stroke-slate-600"
+              />
+              <text
+                x="102"
+                y="90"
+                textAnchor="middle"
+                className="fill-slate-900 dark:fill-slate-100"
+                fontSize="11"
+                fontWeight="700"
+              >
                 {summary.polycrisisEdges[0]?.coOccurrenceCount ?? 0}건
               </text>
 
-              <rect x="190" y="75" width="56" height="22" rx="6" fill="#ffffff" stroke="#cbd5e1" />
-              <text x="218" y="90" textAnchor="middle" fill="#0f172a" fontSize="11" fontWeight="700">
+              <rect
+                x="190"
+                y="75"
+                width="56"
+                height="22"
+                rx="6"
+                className="fill-white stroke-slate-300 dark:fill-slate-900 dark:stroke-slate-600"
+              />
+              <text
+                x="218"
+                y="90"
+                textAnchor="middle"
+                className="fill-slate-900 dark:fill-slate-100"
+                fontSize="11"
+                fontWeight="700"
+              >
                 {summary.polycrisisEdges[2]?.coOccurrenceCount ?? 0}건
               </text>
 
-              <rect x="132" y="143" width="56" height="22" rx="6" fill="#ffffff" stroke="#cbd5e1" />
-              <text x="160" y="158" textAnchor="middle" fill="#0f172a" fontSize="11" fontWeight="700">
+              <rect
+                x="132"
+                y="143"
+                width="56"
+                height="22"
+                rx="6"
+                className="fill-white stroke-slate-300 dark:fill-slate-900 dark:stroke-slate-600"
+              />
+              <text
+                x="160"
+                y="158"
+                textAnchor="middle"
+                className="fill-slate-900 dark:fill-slate-100"
+                fontSize="11"
+                fontWeight="700"
+              >
                 {summary.polycrisisEdges[1]?.coOccurrenceCount ?? 0}건
               </text>
             </svg>
@@ -138,20 +208,25 @@ export function LiveDashboardTab({
 
           <div className="mt-4 space-y-2.5">
             {summary.polycrisisEdges.map((edge) => (
-              <div key={edge.id} className="rounded-lg border border-slate-200 bg-white p-3">
+              <div
+                key={edge.id}
+                className="rounded-lg border border-slate-200 bg-white p-3 dark:border-slate-800 dark:bg-slate-950/60"
+              >
                 <div className="flex items-center justify-between gap-2">
-                  <span className="text-xs font-bold text-slate-900">{edge.title}</span>
-                  <span className="tabular-nums shrink-0 rounded-full bg-rose-50 px-2 py-0.5 text-[11px] font-semibold text-rose-700">
+                  <span className="text-xs font-bold text-slate-900 dark:text-slate-100">{edge.title}</span>
+                  <span className="tabular-nums shrink-0 rounded-full bg-rose-50 px-2 py-0.5 text-[11px] font-semibold text-rose-700 dark:bg-rose-950/60 dark:text-rose-300">
                     동시 {edge.coOccurrenceCount}건
                   </span>
                 </div>
-                <p className="mt-1 text-xs leading-relaxed text-slate-600">{edge.mechanism}</p>
-                <div className="mt-2 flex items-center justify-between text-[11px] text-slate-500">
+                <p className="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
+                  {edge.mechanism}
+                </p>
+                <div className="mt-2 flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400">
                   <span>근거: {edge.evidenceStat}</span>
                   <button
                     type="button"
                     onClick={() => onSelectSolutionFromPainPoint(edge.breakPointSolutionId)}
-                    className="inline-flex items-center gap-0.5 font-semibold text-indigo-600 hover:text-indigo-800"
+                    className="inline-flex items-center gap-0.5 font-semibold text-indigo-600 hover:text-indigo-800 dark:text-indigo-400 dark:hover:text-indigo-300"
                   >
                     끊기 처방 보기 <ArrowRight className="h-3 w-3" />
                   </button>
@@ -162,15 +237,15 @@ export function LiveDashboardTab({
         </div>
 
         {/* Top 10 Real-time Pain Points */}
-        <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs lg:col-span-7">
+        <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900 lg:col-span-7">
           <div className="flex items-center justify-between gap-2">
             <div className="flex items-center gap-2">
               <Flame className="h-4 w-4 text-amber-500" />
-              <h2 className="text-base font-bold text-slate-900">
+              <h2 className="text-base font-bold text-slate-900 dark:text-slate-100">
                 실시간 급상승 청년 Pain Point Top 10
               </h2>
             </div>
-            <span className="text-xs text-slate-500">빈도 × 긴급도 × 가중치 기준</span>
+            <span className="text-xs text-slate-500 dark:text-slate-400">빈도 × 긴급도 × 가중치 기준</span>
           </div>
 
           <div className="mt-4 space-y-3">
@@ -180,35 +255,37 @@ export function LiveDashboardTab({
               return (
                 <div
                   key={pp.id}
-                  className="rounded-lg border border-slate-100 bg-slate-50/70 p-3 transition hover:border-slate-200 hover:bg-white"
+                  className="rounded-lg border border-slate-100 bg-slate-50/70 p-3 transition hover:border-slate-200 hover:bg-white dark:border-slate-800 dark:bg-slate-950/60 dark:hover:border-slate-700 dark:hover:bg-slate-800/60"
                 >
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <div className="flex items-center gap-2">
-                      <span className="tabular-nums flex h-5 w-5 items-center justify-center rounded-full bg-slate-900 text-[11px] font-bold text-white">
+                      <span className="tabular-nums flex h-5 w-5 items-center justify-center rounded-full bg-slate-900 text-[11px] font-bold text-white dark:bg-indigo-600">
                         {index + 1}
                       </span>
                       <span className={`rounded border px-1.5 py-0.5 text-[11px] font-semibold ${meta.badgeClass}`}>
                         {meta.shortLabel}
                       </span>
-                      <span className="text-sm font-bold text-slate-900">{pp.name}</span>
+                      <span className="text-sm font-bold text-slate-900 dark:text-slate-100">{pp.name}</span>
                     </div>
                     <div className="flex items-center gap-2 text-xs">
-                      <span className="tabular-nums font-semibold text-slate-700">{pp.count}건</span>
-                      <span className="tabular-nums text-slate-400">|</span>
-                      <span className="tabular-nums text-slate-600">긴급 {pp.avgUrgency}</span>
+                      <span className="tabular-nums font-semibold text-slate-700 dark:text-slate-200">
+                        {pp.count}건
+                      </span>
+                      <span className="tabular-nums text-slate-400 dark:text-slate-600">|</span>
+                      <span className="tabular-nums text-slate-600 dark:text-slate-400">긴급 {pp.avgUrgency}</span>
                       <button
                         type="button"
                         onClick={() => onSelectSolutionFromPainPoint(pp.relatedSolutionIds[0])}
-                        className="rounded-md border border-violet-200 bg-violet-50 px-2 py-0.5 text-[11px] font-semibold text-violet-700 hover:bg-violet-100"
+                        className="rounded-md border border-violet-200 bg-violet-50 px-2 py-0.5 text-[11px] font-semibold text-violet-700 hover:bg-violet-100 dark:border-violet-800/80 dark:bg-violet-950/60 dark:text-violet-300 dark:hover:bg-violet-900/60"
                       >
                         해결책 연결
                       </button>
                     </div>
                   </div>
-                  <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-slate-200">
+                  <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-slate-200 dark:bg-slate-800">
                     <div className={`h-full rounded-full ${meta.barClass}`} style={{ width: `${barWidth}%` }} />
                   </div>
-                  <p className="mt-1.5 text-xs text-slate-600">{pp.description}</p>
+                  <p className="mt-1.5 text-xs text-slate-600 dark:text-slate-400">{pp.description}</p>
                 </div>
               );
             })}
@@ -217,13 +294,13 @@ export function LiveDashboardTab({
       </div>
 
       {/* 3. Live Signals Feed */}
-      <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs">
+      <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
           <div>
-            <h2 className="text-base font-bold text-slate-900">
+            <h2 className="text-base font-bold text-slate-900 dark:text-slate-100">
               실시간 청년 이슈 시그널 피드 ({filteredSignals.length}건)
             </h2>
-            <p className="text-xs text-slate-500">
+            <p className="text-xs text-slate-500 dark:text-slate-400">
               실시간 언론·정책 보도에서 추출한 Pain Point와 매칭된 딥리서치 솔루션 태그를 확인하세요.
             </p>
           </div>
@@ -235,7 +312,7 @@ export function LiveDashboardTab({
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
                 placeholder="키워드·이슈 검색..."
-                className="w-44 rounded-lg border border-slate-300 bg-white py-1.5 pl-8 pr-3 text-xs text-slate-800 placeholder:text-slate-400 focus:border-indigo-500 focus:outline-none"
+                className="w-44 rounded-lg border border-slate-300 bg-white py-1.5 pl-8 pr-3 text-xs text-slate-800 placeholder:text-slate-400 focus:border-indigo-500 focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-slate-100 dark:placeholder:text-slate-500"
               />
             </div>
             {(
@@ -253,8 +330,8 @@ export function LiveDashboardTab({
                 onClick={() => setFilter(btn.id)}
                 className={`rounded-lg px-2.5 py-1.5 text-xs font-semibold transition ${
                   filter === btn.id
-                    ? "bg-slate-900 text-white"
-                    : "border border-slate-200 bg-slate-50 text-slate-600 hover:bg-slate-100"
+                    ? "bg-slate-900 text-white dark:bg-indigo-600"
+                    : "border border-slate-200 bg-slate-50 text-slate-600 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
                 }`}
               >
                 {btn.label}
@@ -270,7 +347,7 @@ export function LiveDashboardTab({
             return (
               <article
                 key={sig.id}
-                className="flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-4 transition hover:border-slate-300 hover:shadow-xs"
+                className="flex flex-col justify-between rounded-xl border border-slate-200 bg-white p-4 transition hover:border-slate-300 hover:shadow-xs dark:border-slate-800 dark:bg-slate-950/60 dark:hover:border-slate-700"
               >
                 <div>
                   <div className="flex flex-wrap items-center gap-1.5">
@@ -278,14 +355,14 @@ export function LiveDashboardTab({
                       {meta.shortLabel}
                     </span>
                     {sig.isPolycrisis && (
-                      <span className="rounded border border-rose-200 bg-rose-50 px-2 py-0.5 text-[11px] font-semibold text-rose-700">
+                      <span className="rounded border border-rose-200 bg-rose-50 px-2 py-0.5 text-[11px] font-semibold text-rose-700 dark:border-rose-800/80 dark:bg-rose-950/60 dark:text-rose-300">
                         복합위기
                       </span>
                     )}
                     <span className={`tabular-nums rounded border px-2 py-0.5 text-[11px] font-semibold ${urgency.className}`}>
                       {urgency.label}
                     </span>
-                    <span className="ml-auto tabular-nums text-[11px] text-slate-400">
+                    <span className="ml-auto tabular-nums text-[11px] text-slate-400 dark:text-slate-500">
                       {sig.source} · {formatKstDateShort(sig.publishedAt)}
                     </span>
                   </div>
@@ -293,22 +370,22 @@ export function LiveDashboardTab({
                     href={sig.link}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-2 inline-flex items-start gap-1 text-sm font-bold leading-snug text-slate-900 hover:text-indigo-700"
+                    className="mt-2 inline-flex items-start gap-1 text-sm font-bold leading-snug text-slate-900 hover:text-indigo-700 dark:text-slate-100 dark:hover:text-indigo-400"
                   >
                     <span>{sig.title}</span>
                     <ExternalLink className="mt-0.5 h-3.5 w-3.5 shrink-0 text-slate-400" />
                   </a>
-                  <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-slate-600">
+                  <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
                     {sig.snippet}
                   </p>
                 </div>
 
-                <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-2.5">
+                <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 pt-2.5 dark:border-slate-800">
                   <div className="flex flex-wrap gap-1">
                     {sig.matchedPainPointLabels.slice(0, 3).map((lbl) => (
                       <span
                         key={lbl}
-                        className="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] font-medium text-slate-700"
+                        className="rounded bg-slate-100 px-1.5 py-0.5 text-[11px] font-medium text-slate-700 dark:bg-slate-800 dark:text-slate-300"
                       >
                         {lbl}
                       </span>
@@ -318,7 +395,7 @@ export function LiveDashboardTab({
                     <button
                       type="button"
                       onClick={() => onSelectSolutionFromPainPoint(sig.matchedSolutionIds[0])}
-                      className="text-[11px] font-semibold text-violet-700 hover:underline"
+                      className="text-[11px] font-semibold text-violet-700 hover:underline dark:text-violet-400"
                     >
                       딥리서치 처방 →
                     </button>

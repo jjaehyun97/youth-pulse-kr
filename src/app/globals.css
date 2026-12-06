@@ -1,4 +1,13 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  color-scheme: light;
+}
+
+html.dark {
+  color-scheme: dark;
+}
 
 @layer base {
   html {
@@ -76,4 +85,29 @@
   color: #334155;
   font-size: 0.88rem;
   margin: 0.85rem 0;
+}
+
+html.dark .report-prose h1,
+html.dark .report-prose h2 {
+  color: #f1f5f9;
+}
+
+html.dark .report-prose h2 {
+  border-bottom-color: #334155;
+}
+
+html.dark .report-prose h3 {
+  color: #e2e8f0;
+}
+
+html.dark .report-prose p,
+html.dark .report-prose ul,
+html.dark .report-prose ol {
+  color: #cbd5e1;
+}
+
+html.dark .report-prose blockquote {
+  background-color: #1e293b;
+  border-left-color: #818cf8;
+  color: #e2e8f0;
 }
